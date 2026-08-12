@@ -1,10 +1,10 @@
-import http from "node:http";
-
+//import http from "node:http";
+import app from "./app.js";
 const port = 3000;
-const routes = {
+/*const routes = {
     "/":{
         message: "Restaurant Ordering System API",
-    }
+    },
     "/categories": {
         message: "Lista de categorias",
     },
@@ -30,9 +30,7 @@ const server = http.createServer((req, res) => {
     });
      res.end(JSON.stringify(response));
 });
-
-server.listen(port, () => {
+*/
+app.listen(port, () => {
     console.log(`Servidor executando em http://localhost:${port}`);
-})
-
-   
+});

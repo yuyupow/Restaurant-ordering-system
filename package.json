@@ -28,10 +28,12 @@
     "start": "node dist/server.js"
   },
   "devDependencies": {
+    "@types/node": "^22.20.1",
     "tsx": "^4.23.12",
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@types/node": "^26.2.0"
+    "@types/express": "^5.0.6",
+    "express": "^5.2.1"
   }
 }
